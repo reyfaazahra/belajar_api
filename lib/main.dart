@@ -4,7 +4,7 @@ import 'package:apiflutter/pages/posts/list_post_screen.dart';
 import 'package:apiflutter/services/auth_service.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -13,8 +13,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false, 
       title: 'Auth Example',
-      home: AuthCheck(), 
+      home: const AuthCheck(),
     );
   }
 }

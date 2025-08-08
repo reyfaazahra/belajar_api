@@ -10,7 +10,7 @@ class ListPostScreen extends StatelessWidget {
     return Container(
       width: double.infinity,
       height: double.infinity,
-      color: Colors.amber,
+      color: Color.fromARGB(255, 245, 107, 171),
       child: FutureBuilder<List<PostModel>>(
         future: PostService.listPost(),
         builder: (context, snapshot) {
